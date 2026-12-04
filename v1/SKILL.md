@@ -1,5 +1,5 @@
 ---
-name: vscode-lyric-video
+name: vscode-lyric-video-v1
 description: Build an interactive 9:16 vertical lyric music video player and offline zero-lag MP4 exporter in the style of a Dark OLED 3D Macro-Camera VS Code TypeScript Editor. Use when the user asks to make a VS Code lyric video, code-editor music video, or 3D code-typing lyric animation from an audio file or words.json timestamps.
 ---
 
