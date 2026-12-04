@@ -21,3 +21,28 @@ gemini-hydrogen-vscode-lyric-video/
 │   └── SKILL.md
 └── v2/
     └── SKILL.md
+```
+
+## Cara Penggunaan
+
+1. Buka sesi chat baru di AI (Gemini / agent pendukung `SKILL.md`), lalu aktifkan atau tempel isi dari **`v1/SKILL.md`**.
+2. Siapkan dua file berikut saat diminta:
+   - **File Audio** (`.mp3`, `.wav`, atau `.m4a`) — *wajib*.
+   - **`words.json`** (file timestamp per kata dari Muse atau *forced-aligner* lain) — *opsional, sangat disarankan untuk lagu komersial agar sinkronisasi presisi*.
+3. Setelah *interactive canvas player* muncul:
+   - Gunakan slider **`Sync Offset (ms)`** jika perlu menggeser timing ketikan terhadap vokal.
+   - Klik **`Render MP4 (Zero-Lag)`** untuk mengunduh hasil video `720×1280` atau `1080×1920` (30fps) dengan audio terkunci.
+
+## Contoh Format `words.json`
+
+Lihat contoh lengkapnya di [`examples/words.example.json`](examples/words.example.json):
+
+```json
+{
+  "words": [
+    { "word": "Late", "start": 0.0, "end": 0.45 },
+    { "word": "night", "start": 0.45, "end": 0.92 },
+    { "word": "screen", "start": 1.0, "end": 1.55 }
+  ]
+}
+```
